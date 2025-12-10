@@ -3,7 +3,7 @@
 Public Class ViewForm
 
     Dim checker As Boolean = True
-
+    'kunwari may commit
     Private connectionString As String =
         "server=localhost; userid=root; password=marcus; database=car_rental;"
 
