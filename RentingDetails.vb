@@ -15,7 +15,7 @@ Public Class RentingDetails
         Me.slctId = selectedId
         Me.checker = updateCheck
     End Sub
-
+    ';
     Public Sub New(car1 As String)
         InitializeComponent()
         Me.car = car1
